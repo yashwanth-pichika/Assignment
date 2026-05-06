@@ -1,0 +1,16 @@
+version: '3.8'
+services:
+  postgres:
+    image: postgres:16
+    container_name: core-api-postgres
+    environment:
+      POSTGRES_DB: core_api
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+  redis:
+    image: redis:7
+    container_name: core-api-redis
+    ports:
+      - "6379:6379"
